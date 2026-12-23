@@ -1,0 +1,4 @@
+pydantic-ai-slim[google,openai]==2.83.0
+streamlit==1.69.0
+python-dotenv==1.2.4
+tzdata

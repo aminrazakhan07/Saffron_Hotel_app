@@ -1,0 +1,13 @@
+[theme]
+baseFontSize = 21
+base = "light"
+primaryColor = "#095AB7"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#E3F2FD"
+textColor = "#111111"
+
+[theme.sidebar]
+backgroundColor = "#1565C0"
+secondaryBackgroundColor = "#0D47A1"
+textColor = "#FFFFFF"
+primaryColor = "#90CAF9"
